@@ -1,0 +1,10 @@
+{
+  "name": "Smart Kitchen OS",
+  "short_name": "KitchenOS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "description": "PWA operativa y gerencial para una planta industrial Cook & Chill.",
+  "icons": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "smart-kitchen-os",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w apps/web",
+    "dev:api": "npm run dev -w apps/api",
+    "build": "npm run build -w @smart-kitchen/shared && npm run build -w @smart-kitchen/api && npm run build -w @smart-kitchen/web",
+    "lint": "npm run lint -w @smart-kitchen/api && npm run lint -w @smart-kitchen/web",
+    "typecheck": "npm run typecheck -w @smart-kitchen/shared && npm run typecheck -w @smart-kitchen/api && npm run typecheck -w @smart-kitchen/web",
+    "prisma:generate": "npm run prisma:generate -w apps/api"
+  }
+}
